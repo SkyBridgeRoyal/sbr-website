@@ -20,29 +20,21 @@ export default async function ServicesPage() {
       </p>
       <div style={{ display: 'grid', gap: '1.5rem' }}>
         {services.map((service) => (
-          <div
+          <Link
             key={service.id}
-            style={{
-              border: '1px solid var(--color-gray)',
-              borderTop: '4px solid var(--color-gold)',
-              borderRadius: '4px',
-              padding: '1.75rem',
-              backgroundColor: 'var(--color-white)',
-            }}
+            href={`/services/${service.slug}`}
+            className="service-card"
           >
-<Link href={`/services/${service.slug}`} style={{ textDecoration: 'none', color: 'inherit' }}>
-  <h2 style={{ fontSize: '1.25rem', marginBottom: '0.5rem' }}>
-    {service.name}
-  </h2>
-</Link>
+            <h2 style={{ fontSize: '1.25rem', marginBottom: '0.5rem' }}>
+              {service.name}
+            </h2>
             <p style={{ marginBottom: '0.5rem' }}>{service.short_benefit}</p>
             <p style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
               {service.price_note}
             </p>
-          </div>
+          </Link>
         ))}
       </div>
     </main>
   )
 }
-
