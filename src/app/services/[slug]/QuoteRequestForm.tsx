@@ -72,19 +72,19 @@ export default function QuoteRequestForm({ serviceId, questions }: Props) {
       <div>
         <label htmlFor="guestName">Full name</label>
         <br />
-        <input id="guestName" name="guestName" type="text" required style={{ width: '100%', padding: '0.5rem' }} />
+        <input id="guestName" name="guestName" type="text" required className="form-input" style={{ width: '100%', padding: '0.5rem' }} />
       </div>
 
       <div>
         <label htmlFor="guestEmail">Email</label>
         <br />
-        <input id="guestEmail" name="guestEmail" type="email" required style={{ width: '100%', padding: '0.5rem' }} />
+        <input id="guestEmail" name="guestEmail" type="email" required className="form-input" style={{ width: '100%', padding: '0.5rem' }} />
       </div>
 
       <div>
         <label htmlFor="guestPhone">Phone number</label>
         <br />
-        <input id="guestPhone" name="guestPhone" type="tel" required style={{ width: '100%', padding: '0.5rem' }} />
+        <input id="guestPhone" name="guestPhone" type="tel" required className="form-input" style={{ width: '100%', padding: '0.5rem' }} />
       </div>
 
       {questions.map((q) => (
@@ -96,7 +96,7 @@ export default function QuoteRequestForm({ serviceId, questions }: Props) {
             name={`question_${q.id}`}
             type="text"
             required={q.is_required}
-            style={{ width: '100%', padding: '0.5rem' }}
+            className="form-input" style={{ width: '100%', padding: '0.5rem' }}
           />
         </div>
       ))}
