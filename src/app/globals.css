@@ -110,3 +110,48 @@ h1, h2, h3 {
   outline: 3px solid var(--color-white);
   outline-offset: 3px;
 }
+
+.back-link {
+  color: var(--color-gold);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.back-link:hover {
+  color: var(--color-navy);
+  text-decoration: underline;
+}
+
+.back-link:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.btn-navy {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-navy:hover:not(:disabled) {
+  background-color: #1A3260;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(11, 29, 58, 0.25);
+}
+
+.btn-navy:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.btn-navy:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

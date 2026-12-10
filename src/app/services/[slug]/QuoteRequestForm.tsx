@@ -108,16 +108,7 @@ export default function QuoteRequestForm({ serviceId, questions }: Props) {
       <button
         type="submit"
         disabled={submitting}
-        style={{
-          backgroundColor: 'var(--color-navy)',
-          color: 'var(--color-white)',
-          border: 'none',
-          padding: '0.875rem 2rem',
-          borderRadius: '4px',
-          fontWeight: 600,
-          fontSize: '1rem',
-          cursor: submitting ? 'default' : 'pointer',
-        }}
+          className="btn-navy"
       >
         {submitting ? 'Submitting...' : 'Request a Quote'}
       </button>
