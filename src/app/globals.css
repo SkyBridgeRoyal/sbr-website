@@ -88,3 +88,25 @@ h1, h2, h3 {
   outline: 3px solid var(--color-gold);
   outline-offset: 2px;
 }
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  padding: 0.875rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: #B8962E;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid var(--color-white);
+  outline-offset: 3px;
+}
