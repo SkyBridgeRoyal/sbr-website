@@ -155,3 +155,20 @@ h1, h2, h3 {
   opacity: 0.6;
   cursor: not-allowed;
 }
+
+.contact-link {
+  color: var(--color-gold);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+.contact-link:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}

@@ -65,7 +65,7 @@ export default async function Home() {
       >
         <p style={{ marginBottom: '0.5rem' }}>Questions? Reach us the fastest way:</p>
         <p style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
-          WhatsApp Business · operations@skybridgeroyal.com
+          WhatsApp Business · <a href="mailto:operations@skybridgeroyal.com" className="contact-link">operations@skybridgeroyal.com</a>
         </p>
       </section>
     </main>
