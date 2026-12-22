@@ -36,7 +36,7 @@ export default async function Home() {
 
       {/* Services preview */}
       <section style={{ padding: '3rem 2rem', maxWidth: '900px', margin: '0 auto' }}>
-        <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>What We Offer</h2>
+        <h2 className="section-title">What We Offer</h2>
         <div style={{ display: 'grid', gap: '1.5rem' }}>
           {services?.map((service) => (
             <Link
@@ -44,7 +44,7 @@ export default async function Home() {
               href={`/services/${service.slug}`}
               className="service-card"
             >
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem' }}>{service.name}</h3>
+              <h3 className="card-title">{service.name}</h3>
               <p style={{ marginBottom: '0.5rem' }}>{service.short_benefit}</p>
               <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
                 Learn more →

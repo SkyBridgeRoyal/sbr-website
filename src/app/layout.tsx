@@ -41,6 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   <Link href="/services" className="nav-link">
     Services
   </Link>
+  <Link href="/track" className="nav-link">Track a Request</Link>
 </nav>
         </header>
         {children}

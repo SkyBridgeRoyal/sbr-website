@@ -14,7 +14,7 @@ export default async function ServicesPage() {
 
   return (
     <main style={{ padding: '3rem 2rem', maxWidth: '900px', margin: '0 auto' }}>
-      <h1 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Our Services</h1>
+      <h1 className="page-title">Our Services</h1>
       <p style={{ color: 'var(--color-gray)', marginBottom: '2.5rem' }}>
         Connecting Africa. Connecting You.
       </p>
@@ -25,7 +25,7 @@ export default async function ServicesPage() {
             href={`/services/${service.slug}`}
             className="service-card"
           >
-            <h2 style={{ fontSize: '1.25rem', marginBottom: '0.5rem' }}>
+            <h2 className="card-title">
               {service.name}
             </h2>
             <p style={{ marginBottom: '0.5rem' }}>{service.short_benefit}</p>

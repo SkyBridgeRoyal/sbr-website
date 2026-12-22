@@ -33,7 +33,7 @@ export default async function ServiceDetailPage({
         ← All Services
       </Link>
 
-      <h1 style={{ marginTop: '1rem', marginBottom: '1rem' }}>{service.name}</h1>
+      <h1 className="page-title">{service.name}</h1>
 
       <p style={{ fontSize: '1.1rem', lineHeight: 1.6, marginBottom: '1.5rem' }}>
         {service.description}
