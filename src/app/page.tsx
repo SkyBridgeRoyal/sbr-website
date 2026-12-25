@@ -54,20 +54,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Contact strip */}
-      <section
-        style={{
-          backgroundColor: 'var(--color-navy)',
-          color: 'var(--color-white)',
-          padding: '2.5rem 2rem',
-          textAlign: 'center',
-        }}
-      >
-        <p style={{ marginBottom: '0.5rem' }}>Questions? Reach us the fastest way:</p>
-        <p style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
-          WhatsApp Business · <a href="mailto:operations@skybridgeroyal.com" className="contact-link">operations@skybridgeroyal.com</a>
-        </p>
-      </section>
     </main>
   )
 }
