@@ -15,7 +15,7 @@ export default async function ServicesPage() {
   return (
     <main style={{ padding: '3rem 2rem', maxWidth: '900px', margin: '0 auto' }}>
       <h1 className="page-title">Our Services</h1>
-      <p style={{ color: 'var(--color-gray)', marginBottom: '2.5rem' }}>
+      <p className="page-subtitle">
         Connecting Africa. Connecting You.
       </p>
       <div style={{ display: 'grid', gap: '1.5rem' }}>

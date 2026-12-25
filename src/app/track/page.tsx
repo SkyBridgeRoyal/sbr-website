@@ -40,7 +40,7 @@ export default function TrackPage() {
   return (
     <main style={{ maxWidth: '700px', margin: '0 auto', padding: '3rem 2rem' }}>
       <h1 className="page-title">Check Your Request</h1>
-      <p style={{ marginBottom: '2rem', lineHeight: 1.6 }}>
+      <p className="page-subtitle">
         Enter the reference number you received and the email you used.
       </p>
 

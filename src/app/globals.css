@@ -243,3 +243,10 @@ textarea.form-input {
 :root {
   --color-gold-text: #8A6A14;
 }
+
+.page-subtitle {
+  color: var(--color-gray);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
