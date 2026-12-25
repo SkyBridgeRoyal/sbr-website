@@ -46,7 +46,7 @@ export default function TrackPage() {
 
       <form onSubmit={handleSubmit} style={{ display: 'grid', gap: '1rem', marginBottom: '2rem' }}>
         <div>
-          <label htmlFor="referenceNumber" style={{ display: 'block', marginBottom: '0.25rem' }}>
+          <label htmlFor="referenceNumber" className="form-label">
             Reference number
           </label>
           <input
@@ -62,7 +62,7 @@ export default function TrackPage() {
         </div>
 
         <div>
-          <label htmlFor="email" style={{ display: 'block', marginBottom: '0.25rem' }}>
+          <label htmlFor="email" className="form-label">
             Email
           </label>
           <input
@@ -82,7 +82,7 @@ export default function TrackPage() {
       </form>
 
       {result && !result.found && (
-        <p role="alert" style={{ color: '#B91C1C' }}>
+        <p role="alert" className="form-error">
           {result.error}
         </p>
       )}

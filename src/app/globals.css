@@ -62,7 +62,7 @@ h1, h2, h3 {
 
 .form-input:focus {
   outline: none;
-  border-color: var(--color-gold);
+  border-color: var(--color-gold-text);
   border-width: 2px;
 }
 
@@ -85,7 +85,7 @@ h1, h2, h3 {
 }
 
 .service-card:focus-visible {
-  outline: 3px solid var(--color-gold);
+  outline: 3px solid var(--color-gold-text);
   outline-offset: 2px;
 }
 
@@ -112,7 +112,7 @@ h1, h2, h3 {
 }
 
 .back-link {
-  color: var(--color-gold);
+  color: var(--color-gold-text);
   font-weight: 600;
   text-decoration: none;
   transition: color 0.15s ease;
@@ -124,7 +124,7 @@ h1, h2, h3 {
 }
 
 .back-link:focus-visible {
-  outline: 3px solid var(--color-gold);
+  outline: 3px solid var(--color-gold-text);
   outline-offset: 2px;
 }
 
@@ -147,7 +147,7 @@ h1, h2, h3 {
 }
 
 .btn-navy:focus-visible {
-  outline: 3px solid var(--color-gold);
+  outline: 3px solid var(--color-gold-text);
   outline-offset: 2px;
 }
 
@@ -215,4 +215,31 @@ h1, h2, h3 {
 
 .form-input::placeholder {
   text-transform: none;
+}
+
+:root {
+  --color-error: #B91C1C;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: 0.35rem;
+}
+
+.form-error {
+  color: var(--color-error);
+  font-weight: 500;
+}
+
+textarea.form-input {
+  min-height: 6rem;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+:root {
+  --color-gold-text: #8A6A14;
 }

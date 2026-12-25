@@ -29,7 +29,7 @@ export default async function ServicesPage() {
               {service.name}
             </h2>
             <p style={{ marginBottom: '0.5rem' }}>{service.short_benefit}</p>
-            <p style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
+            <p style={{ color: 'var(--color-gold-text)', fontWeight: 600 }}>
               {service.price_note}
             </p>
           </Link>

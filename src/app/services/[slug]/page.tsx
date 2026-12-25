@@ -48,7 +48,7 @@ export default async function ServiceDetailPage({
           marginBottom: '2rem',
         }}
       >
-        <p style={{ color: 'var(--color-gold)', fontWeight: 600, fontSize: '1.1rem' }}>
+        <p style={{ color: 'var(--color-gold-text)', fontWeight: 600, fontSize: '1.1rem' }}>
           {service.price_note}
         </p>
       </div>

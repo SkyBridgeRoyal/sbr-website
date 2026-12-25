@@ -46,7 +46,7 @@ export default async function Home() {
             >
               <h3 className="card-title">{service.name}</h3>
               <p style={{ marginBottom: '0.5rem' }}>{service.short_benefit}</p>
-              <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
+              <span style={{ color: 'var(--color-gold-text)', fontWeight: 600 }}>
                 Learn more →
               </span>
             </Link>
