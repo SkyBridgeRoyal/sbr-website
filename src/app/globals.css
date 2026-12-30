@@ -35,8 +35,10 @@ h1, h2, h3 {
   transition: color 0.15s ease;
 }
 
+@media (hover: hover) {
 .nav-brand:hover {
   color: var(--color-gold);
+}
 }
 
 .nav-link {
@@ -46,9 +48,11 @@ h1, h2, h3 {
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
+@media (hover: hover) {
 .nav-link:hover {
   color: var(--color-white);
   text-decoration: underline;
+}
 }
 
 
@@ -78,10 +82,12 @@ h1, h2, h3 {
   transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
 }
 
+@media (hover: hover) {
 .service-card:hover {
   border-color: var(--color-gold);
   box-shadow: 0 6px 16px rgba(11, 29, 58, 0.15);
   transform: translateY(-2px);
+}
 }
 
 .service-card:focus-visible {
@@ -100,10 +106,12 @@ h1, h2, h3 {
   transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
+@media (hover: hover) {
 .btn-primary:hover {
   background-color: #B8962E;
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
 }
 
 .btn-primary:focus-visible {
@@ -118,9 +126,11 @@ h1, h2, h3 {
   transition: color 0.15s ease;
 }
 
+@media (hover: hover) {
 .back-link:hover {
   color: var(--color-navy);
   text-decoration: underline;
+}
 }
 
 .back-link:focus-visible {
@@ -140,10 +150,12 @@ h1, h2, h3 {
   transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
+@media (hover: hover) {
 .btn-navy:hover:not(:disabled) {
   background-color: #1A3260;
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(11, 29, 58, 0.25);
+}
 }
 
 .btn-navy:focus-visible {
@@ -163,9 +175,11 @@ h1, h2, h3 {
   transition: color 0.15s ease;
 }
 
+@media (hover: hover) {
 .contact-link:hover {
   color: var(--color-white);
   text-decoration: underline;
+}
 }
 
 .contact-link:focus-visible {

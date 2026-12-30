@@ -53,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           style={{
             backgroundColor: 'var(--color-navy)',
             color: 'var(--color-white)',
-            padding: '2.5rem 2rem',
+            padding: '2.5rem 1.5rem',
             textAlign: 'center',
           }}
         >
@@ -69,9 +69,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <p style={{ color: 'var(--color-gold)', marginBottom: '1.5rem' }}>
             Connecting Africa. Connecting You.
           </p>
-          <p style={{ marginBottom: '0.5rem' }}>Questions? Reach us the fastest way:</p>
-          <p style={{ color: 'var(--color-gold)', fontWeight: 600, marginBottom: '1.5rem' }}>
-            WhatsApp Business ·{' '}
+          <p style={{ marginBottom: '0.5rem' }}>Questions? We&apos;re here to help.</p>
+          <p style={{ marginBottom: '1.5rem' }}>
             <a href="mailto:operations@skybridgeroyal.com" className="contact-link">
               operations@skybridgeroyal.com
             </a>

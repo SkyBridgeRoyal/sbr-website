@@ -15,11 +15,11 @@ export default async function Home() {
         style={{
           backgroundColor: 'var(--color-navy)',
           color: 'var(--color-white)',
-          padding: '4rem 2rem',
+          padding: 'clamp(2.5rem, 8vw, 4rem) 1.5rem',
           textAlign: 'center',
         }}
       >
-        <h1 style={{ color: 'var(--color-white)', fontSize: '2.5rem', marginBottom: '1rem' }}>
+        <h1 style={{ color: 'var(--color-white)', fontSize: 'clamp(1.75rem, 7vw, 2.5rem)', marginBottom: '1rem' }}>
           SkyBridge Royal Passage
         </h1>
         <p style={{ fontSize: '1.25rem', color: 'var(--color-gold)', marginBottom: '2rem' }}>
