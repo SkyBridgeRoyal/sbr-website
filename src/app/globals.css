@@ -392,3 +392,25 @@ select.form-input option {
 select.form-input:has(option[value=""]:checked) {
   font-weight: 400;
 }
+
+/* Every field the same height (textareas keep their own taller size) */
+.form-input {
+  min-height: 2.75rem;
+}
+
+/* iPhone: stop date boxes growing wider than other fields */
+input[type="date"].form-input,
+input[type="datetime-local"].form-input {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  background-color: var(--color-white);
+  text-align: left;
+}
+
+input[type="date"].form-input::-webkit-date-and-time-value,
+input[type="datetime-local"].form-input::-webkit-date-and-time-value {
+  text-align: left;
+}
