@@ -23,7 +23,7 @@ export default async function ServiceDetailPage({
 
   const { data: questions } = await supabase
     .from('service_questions')
-    .select('id, question_label, field_type, is_required')
+    .select('id, question_label, field_type, is_required, options')
     .eq('service_id', service.id)
     .order('display_order', { ascending: true })
 

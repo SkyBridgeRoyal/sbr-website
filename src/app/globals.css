@@ -264,3 +264,131 @@ textarea.form-input {
   line-height: 1.6;
   margin-bottom: 2rem;
 }
+
+/* Form: optional marker, hints, and "choose any" lists */
+.form-optional {
+  font-weight: 400;
+  color: var(--color-gray);
+}
+
+.form-hint {
+  font-size: 0.9rem;
+  color: var(--color-gray);
+  margin: 0 0 0.5rem;
+}
+
+.form-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.form-fieldset legend {
+  padding: 0;
+}
+
+.choice-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--color-gray);
+  border-radius: 4px;
+  color: var(--color-navy);
+  cursor: pointer;
+}
+
+.choice-option input {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  accent-color: var(--color-navy);
+}
+
+.choice-option:has(input:checked) {
+  border-color: var(--color-navy);
+  background-color: #F3F4F6;
+}
+
+.choice-option:has(input:focus-visible) {
+  outline: 2px solid var(--color-gold-text);
+  outline-offset: 2px;
+}
+
+select.form-input {
+  background-color: var(--color-white);
+  min-height: 2.75rem;
+}
+
+/* 16px text stops iPhones from zooming in when a field is tapped */
+.form-input {
+  font-size: 1rem;
+}
+
+/* Dropdowns: same height as text boxes, with our own arrow */
+select.form-input {
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 2.75rem;
+  padding-right: 2.5rem !important;
+  border-radius: 4px;
+  color: var(--color-navy);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1D3A' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  cursor: pointer;
+}
+
+/* Empty-field text, site-wide: lighter than real answers, still readable */
+:root {
+  --color-placeholder: #6B7280;
+}
+
+/* Typed placeholders, e.g. "e.g. D80F47AE" */
+::placeholder {
+  color: var(--color-placeholder);
+  opacity: 1;
+}
+
+/* Empty date and date-time boxes */
+.date-empty,
+.date-empty::-webkit-datetime-edit {
+  color: var(--color-placeholder);
+}
+
+/* Dropdowns still showing "Choose one" */
+select.form-input:has(option[value=""]:checked) {
+  color: var(--color-placeholder);
+}
+
+/* The choices inside an open dropdown always use normal text */
+select.form-input option {
+  color: var(--color-navy);
+}
+
+/* Real answers in dark navy, so they stand out from empty-field text */
+.form-input {
+  color: var(--color-navy);
+}
+
+/* Empty date boxes stay grey (this must come after the rule above) */
+.form-input.date-empty,
+.form-input.date-empty::-webkit-datetime-edit {
+  color: var(--color-placeholder);
+}
+
+/* Answers slightly heavier so they read clearly as filled in */
+.form-input {
+  font-weight: 500;
+}
+
+/* Empty-field text stays at normal weight */
+.form-input::placeholder,
+.form-input.date-empty,
+.form-input.date-empty::-webkit-datetime-edit,
+select.form-input:has(option[value=""]:checked) {
+  font-weight: 400;
+}
